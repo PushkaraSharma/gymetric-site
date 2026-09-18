@@ -1,532 +1,478 @@
 <!DOCTYPE html>
-<html class="scroll-smooth transition-colors duration-300" lang="en">
+<html lang="en">
 
 <head>
   <meta charset="utf-8" />
-  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-  <title>GymKarta - Smart Gym Management</title>
-  <link href="https://fonts.googleapis.com" rel="preconnect" />
-  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&amp;display=swap"
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GymKarta | Gym Management App for iOS &amp; Android</title>
+  <meta name="description"
+    content="GymKarta is a gym mobile app for owners: manage members, track dues, share receipts, and send WhatsApp renewal reminders from the gym floor." />
+  <link rel="canonical" href="https://gymkarta.indieroots.in/" />
+  <link rel="icon" href="assets/app_icon.png" type="image/png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="GymKarta" />
+  <meta property="og:title" content="GymKarta | Gym Management App for iOS &amp; Android" />
+  <meta property="og:description"
+    content="The gym owner app for memberships, payments, receipts, and WhatsApp reminders — live on iPhone and Android." />
+  <meta property="og:url" content="https://gymkarta.indieroots.in/" />
+  <meta property="og:image" content="https://gymkarta.indieroots.in/assets/main.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GymKarta | Gym Management App for iOS &amp; Android" />
+  <meta name="twitter:description"
+    content="Manage members, dues, receipts, and renewals from one gym mobile app." />
+  <meta name="twitter:image" content="https://gymkarta.indieroots.in/assets/main.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;display=swap"
     rel="stylesheet" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
-    rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-
-  <style>
-    :root {
-      --primary: 79 70 229;
-      /* #4F46E5 */
-      --background: 255 255 255;
-      --surface: 248 250 252;
-      /* #F8FAFC */
-      --text-main: 15 23 42;
-      /* #0F172A */
-      --text-muted: 100 116 139;
-      /* #64748B */
-    }
-
-    .dark {
-      --background: 11 17 32;
-      /* Deep Navy for Background */
-      --surface: 30 41 59;
-      /* Slate 800 */
-      --text-main: 241 245 249;
-      /* Slate 100 */
-      --text-muted: 148 163 184;
-      /* Slate 400 */
-    }
-
-    .phone-frame {
-      border: 8px solid #334155;
-      border-radius: 40px;
-      overflow: hidden;
-      position: relative;
-      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
-      background: #000;
-      transition: border-color 0.3s;
-      z-index: 20;
-    }
-
-    .dark .phone-frame {
-      border-color: #1e293b;
-      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
-    }
-
-    .gradient-text {
-      background: linear-gradient(135deg, #4F46E5 0%, #9333EA 100%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-  </style>
-
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            primary: "rgb(var(--primary) / <alpha-value>)",
-            background: "rgb(var(--background) / <alpha-value>)",
-            surface: "rgb(var(--surface) / <alpha-value>)",
-            "text-main": "rgb(var(--text-main) / <alpha-value>)",
-            "text-muted": "rgb(var(--text-muted) / <alpha-value>)",
-          },
-          fontFamily: {
-            "display": ["Outfit", "sans-serif"]
-          },
-          borderRadius: {
-            "4xl": "2.5rem",
-          },
-        },
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "GymKarta",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "iOS, Android",
+    "description": "Gym management app for gym owners to manage members, payments, receipts, and WhatsApp renewal reminders from a phone.",
+    "url": "https://gymkarta.indieroots.in/",
+    "image": "https://gymkarta.indieroots.in/assets/main.png",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    },
+    "downloadUrl": [
+      "https://apps.apple.com/app/gymkarta-gym-management/id6761456834",
+      "https://play.google.com/store/apps/details?id=com.indieroots.gymetric"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is GymKarta available on iOS and Android?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. GymKarta is a gym mobile app for owners on both the App Store and Google Play."
+        }
       },
-    }
+      {
+        "@type": "Question",
+        "name": "Can I send WhatsApp gym reminders from the app?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Send reminders for dues, expiry, and renewals through WhatsApp and push notifications."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does GymKarta generate payment receipts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Share professional payment receipts with your gym logo, signature, and footer details."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can GymKarta replace a paper gym register?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Add members, collect payments, track balances, and act on renewals from one mobile dashboard instead of notebooks and chats."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the gym owner app support dark mode?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. GymKarta includes light and dark themes so revenue, dues, and member lists stay readable on the gym floor."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is GymKarta gym management software or only a website?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "GymKarta is a phone-first gym management app. You run memberships, payments, and reminders from iPhone or Android without opening a desktop."
+        }
+      }
+    ]
+  }
   </script>
 </head>
 
-<body
-  class="font-display antialiased text-text-main bg-background selection:bg-primary/20 selection:text-primary overflow-x-hidden transition-colors duration-300">
-
-  <nav
-    class="sticky top-0 z-50 w-full bg-background/80 backdrop-blur-xl border-b border-text-muted/10 transition-all duration-300">
-    <div class="max-w-[1400px] mx-auto px-6 lg:px-12">
-      <div class="flex h-20 items-center justify-between">
-        <!-- App Icon/Logo -->
-        <a href="#" class="flex items-center gap-3">
-          <!-- Light Mode Logo -->
-          <img src="assets/app_icon.png" alt="GymKarta Logo"
-            class="size-10 rounded-xl shadow-lg shadow-primary/20 object-contain bg-white pb-1 dark:hidden">
-          <!-- Dark Mode Logo -->
-          <img src="assets/app_icon_dark.png" alt="GymKarta Logo"
-            class="size-10 rounded-xl shadow-lg shadow-primary/20 object-contain bg-slate-800 pb-1 hidden dark:block">
-
-          <span class="text-xl font-bold tracking-tight text-text-main">GymKarta</span>
-        </a>
-
-        <div class="hidden md:flex items-center gap-8">
-          <a class="text-sm font-medium text-text-muted hover:text-primary transition-colors"
-            href="#features">Features</a>
-          <a class="text-sm font-medium text-text-muted hover:text-primary transition-colors" href="#maker">Meet the
-            Maker</a>
-        </div>
-
-        <div class="flex items-center gap-4">
-          <button id="theme-toggle"
-            class="p-2 rounded-full hover:bg-surface text-text-muted hover:text-text-main transition-colors">
-            <span class="material-symbols-rounded dark:hidden">dark_mode</span>
-            <span class="material-symbols-rounded hidden dark:block">light_mode</span>
-          </button>
-          <a class="hidden sm:flex h-10 items-center justify-center rounded-full bg-primary px-6 text-sm font-bold text-white transition-all hover:opacity-90 hover:shadow-lg hover:shadow-primary/25"
-            href="#notify-scroll">
-            Notify Me
-          </a>
-        </div>
-      </div>
+<body>
+  <nav>
+    <a href="index.html" class="nav-brand">
+      <img src="assets/app_icon.png" alt="GymKarta logo" class="brand-logo" />
+      <span class="brand-name">GymKarta</span>
+    </a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#include">Includes</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#download" class="nav-cta">Get the app</a>
     </div>
+    <button class="hamburger" type="button" onclick="toggleMenu()" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
   </nav>
 
-  <section class="relative pt-16 pb-24 lg:pt-32 lg:pb-40 overflow-hidden">
-    <!-- Background Decor -->
-    <div
-      class="absolute top-0 right-0 w-[800px] h-[800px] bg-primary/5 dark:bg-primary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 -z-10 transition-colors duration-500">
-    </div>
-    <div
-      class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-purple-500/5 dark:bg-purple-500/10 rounded-full blur-3xl translate-y-1/3 -translate-x-1/3 -z-10 transition-colors duration-500">
-    </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#features" onclick="toggleMenu()">Features</a>
+    <a href="#include" onclick="toggleMenu()">Includes</a>
+    <a href="#reviews" onclick="toggleMenu()">Reviews</a>
+    <a href="#faq" onclick="toggleMenu()">FAQ</a>
+    <a href="gym-management-app.html" onclick="toggleMenu()">Gym management app</a>
+    <a href="privacy.html" onclick="toggleMenu()">Privacy Policy</a>
+    <a href="terms.html" onclick="toggleMenu()">Terms &amp; Conditions</a>
+    <a href="#download" class="mobile-cta" onclick="toggleMenu()">Get the app</a>
+  </div>
 
-    <div class="max-w-[1400px] mx-auto px-6 lg:px-12">
-      <div class="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
-
-        <div class="flex-1 max-w-2xl z-10 text-center lg:text-left">
-          <div
-            class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/10 text-primary text-xs font-bold mb-8 uppercase tracking-wider">
-            <span class="flex h-2 w-2 rounded-full bg-primary animate-pulse"></span>
-            <span>Mobile First App</span>
-          </div>
-
-          <h1 class="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.1] text-text-main mb-8">
-            Smart Gyms run on <span class="gradient-text">Autopilot</span>
-          </h1>
-
-          <p class="text-xl text-text-muted mb-10 leading-relaxed font-light">
-            No complex software, no desktop required. Just a powerful mobile app to automate renewals and manage your
-            gym on the go.
-          </p>
-
-          <!-- App Store Buttons -->
-          <div class="flex flex-col sm:flex-row items-center gap-4 justify-center lg:justify-start">
-            <a href="https://apps.apple.com/app/gymkarta-gym-management/id6761456834"
-              class="flex items-center gap-3 bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 h-16 px-6 rounded-2xl hover:opacity-90 transition-all shadow-xl hover:-translate-y-1 transform">
-              <span class="material-symbols-rounded text-3xl">phone_iphone</span>
-              <div class="text-left leading-none">
-                <span class="text-[10px] uppercase opacity-70 font-semibold display-block">Download on the</span>
-                <div class="font-bold text-lg">App Store</div>
-              </div>
-            </a>
-            <a href="https://play.google.com/store/apps/details?id=com.indieroots.gymetric&pcampaignid=web_share"
-              target="_blank"
-              class="flex items-center gap-3 bg-white dark:bg-slate-800 text-slate-900 dark:text-white border border-slate-200 dark:border-slate-700 h-16 px-6 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-700 transition-all shadow-md hover:-translate-y-1 transform">
-              <span class="material-symbols-rounded text-3xl">android</span>
-              <div class="text-left leading-none">
-                <span class="text-[10px] uppercase opacity-70 font-semibold display-block">Get it on</span>
-                <div class="font-bold text-lg">Google Play</div>
-              </div>
-            </a>
-          </div>
+  <header class="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-glow2"></div>
+    <div class="hero-grid">
+      <div class="hero-left">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Now live on iOS and Android
         </div>
-
-        <!-- Hero Image / Phone Mockup with Canvas Sequence -->
-        <div class="flex-1 w-full relative perspective-1000" id="phone-container">
-          <div id="hero-phone"
-            class="relative w-[300px] sm:w-[350px] mx-auto lg:mx-0 lg:ml-auto transition-transform duration-100 ease-out sticky top-24">
-            <div class="phone-frame bg-surface aspect-[9/19.5] shadow-2xl relative">
-
-
-              <!-- Canvas for Sequence (Both Light and Dark handled by JS) -->
-              <canvas id="sequence-canvas" width="450" height="975"
-                class="w-full h-full object-cover rounded-[32px]"></canvas>
-
-            </div>
-          </div>
+        <h1>GymKarta — gym management app for owners on <span>iOS and Android</span></h1>
+        <p class="hero-sub">Add members, collect payments, generate receipts, pause memberships, clear balances, and act
+          on renewals without opening a desktop.</p>
+        <div class="hero-actions">
+          <a href="https://apps.apple.com/app/gymkarta-gym-management/id6761456834" class="btn-store"
+            aria-label="Download GymKarta on the App Store">
+            <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+            </svg>
+            <span class="btn-store-copy"><small>Download on the</small><strong>App Store</strong></span>
+          </a>
+          <a href="https://play.google.com/store/apps/details?id=com.indieroots.gymetric&amp;pcampaignid=web_share"
+            class="btn-store" target="_blank" rel="noopener"
+            aria-label="Get GymKarta on Google Play">
+            <img class="store-icon" src="assets/googlePlay.png" alt="" />
+            <span class="btn-store-copy"><small>GET IT ON</small><strong>Google Play</strong></span>
+          </a>
         </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="py-24 bg-surface transition-colors duration-300" id="features">
-    <div class="max-w-[1400px] mx-auto px-6 lg:px-12">
-      <div class="max-w-3xl mb-16">
-        <h2 class="text-3xl md:text-4xl font-bold text-text-main mb-6">Features that <span class="text-primary">Actually
-            Matter</span></h2>
-        <p class="text-lg text-text-muted">No bloated desktop software. Just the essential tools you need to run your
-          gym from your phone.</p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-
-        <div
-          class="bg-background p-8 rounded-4xl border border-text-muted/10 shadow-sm hover:shadow-lg transition-all group">
-          <div
-            class="size-14 rounded-2xl bg-[#25D366]/10 text-[#25D366] flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-            <span class="material-symbols-rounded text-3xl">chat</span>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-num">iOS + Android</span>
+            <span class="stat-label">Gym mobile app, live now</span>
           </div>
-          <h3 class="text-xl font-bold text-text-main mb-3">WhatsApp Integration</h3>
-          <p class="text-text-muted">Automated reminders for renewals, onboarding messages, and personalized greetings.
-          </p>
-        </div>
-
-        <div
-          class="bg-background p-8 rounded-4xl border border-text-muted/10 shadow-sm hover:shadow-lg transition-all group">
-          <div
-            class="size-14 rounded-2xl bg-primary/10 text-primary flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-            <!-- Light Mode Icon -->
-            <img src="assets/app_icon.png" class="size-8 object-contain dark:hidden">
-            <!-- Dark Mode Icon -->
-            <img src="assets/app_icon_dark.png" class="size-8 object-contain hidden dark:block">
+          <div class="stat-item">
+            <span class="stat-num">Receipts</span>
+            <span class="stat-label">Logo and signature ready</span>
           </div>
-          <h3 class="text-xl font-bold text-text-main mb-3">Mobile First</h3>
-          <p class="text-text-muted">100% optimized for iOS and Android. Manage your gym while walking the floor.</p>
-        </div>
-
-        <div
-          class="bg-background p-8 rounded-4xl border border-text-muted/10 shadow-sm hover:shadow-lg transition-all group">
-          <div
-            class="size-14 rounded-2xl bg-orange-500/10 text-orange-500 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-            <span class="material-symbols-rounded text-3xl">card_membership</span>
-          </div>
-          <h3 class="text-xl font-bold text-text-main mb-3">Smart Memberships</h3>
-          <p class="text-text-muted">Effortless expiry checks and renewals. We handle the math for you.</p>
-        </div>
-
-        <div
-          class="bg-background p-8 rounded-4xl border border-text-muted/10 shadow-sm hover:shadow-lg transition-all group lg:col-span-2 relative overflow-hidden">
-          <div
-            class="absolute top-6 right-6 px-3 py-1 bg-yellow-400/20 text-yellow-600 dark:text-yellow-400 text-xs font-bold rounded-full border border-yellow-400/20">
-            COMING SOON</div>
-          <div class="relative z-10 max-w-md">
-            <div
-              class="size-14 rounded-2xl bg-purple-500/10 text-purple-500 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-              <span class="material-symbols-rounded text-3xl">psychology</span>
-            </div>
-            <h3 class="text-xl font-bold text-text-main mb-3">AI Coach</h3>
-            <p class="text-text-muted mb-6">Generate personalized exercise and diet plans instantly based on client
-              physique and goals.</p>
-          </div>
-        </div>
-
-        <div
-          class="bg-background p-8 rounded-4xl border border-text-muted/10 shadow-sm hover:shadow-lg transition-all group">
-          <div
-            class="absolute top-6 right-6 px-3 py-1 bg-blue-400/20 text-blue-600 dark:text-blue-400 text-xs font-bold rounded-full border border-blue-400/20">
-            COMING SOON</div>
-          <div
-            class="size-14 rounded-2xl bg-blue-500/10 text-blue-500 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-            <span class="material-symbols-rounded text-3xl">fingerprint</span>
-          </div>
-          <h3 class="text-xl font-bold text-text-main mb-3">Biometrics</h3>
-          <p class="text-text-muted">Seamless access control directly integrated with mobile devices.</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="py-24 bg-background transition-colors duration-300">
-    <div class="max-w-[1400px] mx-auto px-6 lg:px-12">
-      <div class="flex flex-col lg:flex-row items-center gap-16">
-        <div class="flex-1 text-center lg:text-left">
-          <h2 class="text-3xl md:text-4xl font-bold text-text-main mb-6">Designed for Your Eyes</h2>
-          <p class="text-lg text-text-muted mb-8">
-            Switch instantly between Light and Dark mode.
-          </p>
-
-          <!-- Toggle controls that actually switch theme and update UI -->
-          <div class="inline-flex p-1 rounded-2xl bg-surface border border-text-muted/10">
-            <button id="light-btn" onclick="setTheme('light')"
-              class="px-6 py-3 rounded-xl hover:bg-white dark:hover:bg-slate-700 text-text-muted font-medium text-sm transition-all">Light</button>
-            <button id="dark-btn" onclick="setTheme('dark')"
-              class="px-6 py-3 rounded-xl hover:bg-white dark:hover:bg-slate-700 text-text-muted font-medium text-sm transition-all">Dark</button>
-          </div>
-        </div>
-
-        <div class="flex-1 relative perspective-1000">
-          <div class="relative w-[300px] mx-auto transform rotate-6 hover:rotate-0 transition-transform duration-700">
-            <div class="phone-frame bg-surface aspect-[9/19.5] shadow-2xl">
-
-              <!-- Dynamic Image based on Theme -->
-              <img id="theme-showcase-img" src="assets/app_screenshot_v1.png" class="w-full h-full object-cover">
-            </div>
+          <div class="stat-item">
+            <span class="stat-num">Action items</span>
+            <span class="stat-label">Dues and expiry on home</span>
           </div>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="py-24 bg-surface transition-colors duration-300" id="maker">
-    <div class="max-w-[1400px] mx-auto px-6 lg:px-12">
-      <div class="bg-gradient-to-br from-slate-900 to-slate-950 dark:from-slate-900 dark:to-[#0B1120] rounded-4xl p-8 lg:p-16 text-white overflow-hidden relative border border-white/10 shadow-2xl hover:border-primary/30 transition-all duration-500 group/maker">
-        <div
-          class="absolute top-0 right-0 w-[600px] h-[600px] bg-primary/20 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2">
-        </div>
-        <div class="relative z-10 flex flex-col md:flex-row gap-12 items-center">
-          <div class="flex-1">
-            <div
-              class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-white text-xs font-bold mb-6 border border-white/20">
-              <span>Meet the Maker</span>
-            </div>
-            <h2 class="text-3xl lg:text-4xl font-bold mb-6 text-white">Pushkara Sharma</h2>
-            <p class="text-gray-300 text-lg leading-relaxed mb-6">
-              "I built GymKarta after watching my local gym owner struggle with legacy systems. I believe fitness
-              management should be seamless."
-            </p>
-          </div>
-          <div class="w-full md:w-1/3 flex justify-center">
-            <div class="size-64 rounded-full bg-gradient-to-br from-primary to-purple-600 p-1">
-              <div class="w-full h-full rounded-full bg-gray-800 overflow-hidden flex items-center justify-center">
-                <img src="assets/maker_photo.jpg" class="w-full h-full object-cover group-hover/maker:scale-110 transition-transform duration-700">
-              </div>
-            </div>
-          </div>
+      <div class="hero-right">
+        <div class="hero-visual">
+          <img src="assets/main.png"
+            alt="GymKarta gym management app showing member profile, membership list, and revenue dashboard on iPhone" />
         </div>
       </div>
     </div>
-  </section>
+  </header>
 
-  <section class="py-24 bg-background transition-colors duration-300" id="notify-scroll">
-    <div class="max-w-4xl mx-auto px-6 text-center">
-      <div class="size-16 mx-auto rounded-full bg-primary/10 flex items-center justify-center text-primary mb-8">
-        <span class="material-symbols-rounded text-3xl">notifications_active</span>
+  <div class="problem-bar">
+    <p>Tired of <strong>paper registers, scattered WhatsApp chats, and guessing who owes dues?</strong> GymKarta is a
+      gym owner app that keeps members, payments, and renewals on one mobile dashboard.</p>
+  </div>
+
+  <section class="include-wrap" id="include">
+    <div class="features-header fade-up">
+      <div class="section-label" style="justify-content:center">Product tour</div>
+      <h2 class="section-title">What a gym mobile app should include</h2>
+      <p class="section-sub">Membership management, payments, and the next action — without switching to a desktop.</p>
+    </div>
+    <div class="include-layout fade-up">
+      <div class="include-phone">
+        <img id="includePhone" src="assets/profile.png"
+          alt="GymKarta member profile with plan, payments, and WhatsApp contact" />
+        <div class="include-dots" id="includeDots"></div>
       </div>
-      <h2 class="text-4xl md:text-5xl font-black text-text-main mb-6 tracking-tight">Stay Updated</h2>
-      <p class="text-xl text-text-muted mb-10">
-        Get notified when we launch. No spam.
-      </p>
-      <form id="notifyForm" class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
-        <input id="emailInput"
-          class="flex-1 h-14 px-6 rounded-2xl border-text-muted/20 bg-surface dark:bg-slate-800 focus:ring-2 focus:ring-primary focus:border-transparent outline-none shadow-sm text-text-main placeholder:text-text-muted/50"
-          required placeholder="Enter your email address" type="email" />
-        <button type="submit"
-          class="h-14 px-8 rounded-2xl bg-primary text-white font-bold hover:bg-primary-dark transition-all shadow-lg shadow-primary/25">
-          Notify Me
+      <div class="include-cards">
+        <button class="include-card is-active" type="button" aria-pressed="true" data-src="assets/profile.png">
+          <h3>Member profile in one tap</h3>
+          <p>See plan, days left, balance due, payments, and WhatsApp contact without flipping through a register.</p>
         </button>
-      </form>
+        <button class="include-card" type="button" aria-pressed="false" data-src="assets/members.png">
+          <h3>Membership list you can search</h3>
+          <p>Find members by name or phone. Filter active, expiring, and overdue so follow-ups happen the same day.</p>
+        </button>
+        <button class="include-card" type="button" aria-pressed="false" data-src="assets/actions.png">
+          <h3>Revenue and action dashboard</h3>
+          <p>Monthly revenue, expiring memberships, and expired members sit on the home screen with clear next steps.
+          </p>
+        </button>
+        <button class="include-card" type="button" aria-pressed="false" data-src="assets/renew.png">
+          <h3>Payments, pause, and renew</h3>
+          <p>Record UPI or cash, pause a plan, edit pricing, and keep payment history with the member — not in a chat
+            thread.</p>
+        </button>
+      </div>
     </div>
   </section>
 
-  <footer class="bg-surface border-t border-text-muted/10 py-12 transition-colors duration-300">
-    <div class="max-w-[1400px] mx-auto px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-6">
-      <div class="flex items-center gap-2">
-        <!-- Light Mode Logo -->
-        <img src="assets/app_icon.png" class="size-8 object-contain dark:hidden">
-        <!-- Dark Mode Logo -->
-        <img src="assets/app_icon_dark.png" class="size-8 object-contain hidden dark:block">
-        <span class="font-bold text-text-main">GymKarta</span>
+  <section class="features-wrap" id="features">
+    <div class="features-header fade-up">
+      <h2 class="section-title">Why gym owners choose GymKarta</h2>
+      <p class="section-sub">A gym management app built for daily floor work: revenue, dues, member status, and the next
+        reminder.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feat-card fade-up">
+        <div class="feat-icon">
+          <svg viewBox="0 0 24 24">
+            <rect x="4" y="4" width="16" height="16" rx="2" />
+            <path d="M8 10h8M8 14h5" />
+          </svg>
+        </div>
+        <h3>Actionable dashboard</h3>
+        <p>See revenue, outstanding balances, and expiring memberships with clear action buttons on the home screen.</p>
       </div>
-      <div class="flex gap-6 text-sm text-text-muted">
-        <a href="privacy.html" class="hover:text-primary transition-colors">Privacy Policy</a>
-        <a href="terms.html" class="hover:text-primary transition-colors">Terms & Conditions</a>
+      <div class="feat-card fade-up" style="transition-delay:.05s">
+        <div class="feat-icon">
+          <svg viewBox="0 0 24 24">
+            <circle cx="9" cy="8" r="3" />
+            <path d="M4 19c.6-3 2.6-4.5 5-4.5S13.4 16 14 19" />
+            <path d="M17 8h4M19 6v4" />
+          </svg>
+        </div>
+        <h3>Fast member onboarding</h3>
+        <p>Add personal details, assign a plan, and collect payment through a guided mobile flow.</p>
       </div>
-      <div class="text-sm text-text-muted">
-        © 2026 GymKarta.
+      <div class="feat-card fade-up" style="transition-delay:.1s">
+        <div class="feat-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M7 3.5h7.5L19 8v12.5H7z" />
+            <path d="M14.5 3.5V8H19" />
+            <path d="M10 12h6M10 16h6" />
+          </svg>
+        </div>
+        <h3>Receipt generation</h3>
+        <p>Share professional payment receipts with your gym logo, signature, and footer details.</p>
+      </div>
+      <div class="feat-card fade-up" style="transition-delay:.15s">
+        <div class="feat-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M5 18.5 6.5 15H18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11.5z" />
+          </svg>
+        </div>
+        <h3>WhatsApp and push reminders</h3>
+        <p>Send reminders for dues, expiry, and renewals through WhatsApp and push notifications.</p>
+      </div>
+      <div class="feat-card fade-up" style="transition-delay:.2s">
+        <div class="feat-icon">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="8" />
+            <path d="M12 8v4l3 2" />
+          </svg>
+        </div>
+        <h3>Clear customer balances</h3>
+        <p>Track pending dues, record payments, and clear balances without hunting through notebooks or chats.</p>
+      </div>
+      <div class="feat-card fade-up" style="transition-delay:.25s">
+        <div class="feat-icon">
+          <svg viewBox="0 0 24 24">
+            <rect x="4" y="5" width="16" height="16" rx="2" />
+            <path d="M8 3v4M16 3v4M4 11h16" />
+          </svg>
+        </div>
+        <h3>Renew, pause, and edit plans</h3>
+        <p>Update membership duration, pricing, pauses, and renewals while keeping payment history organized.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="darkmode-wrap" id="dark-mode">
+    <div class="darkmode-layout fade-up">
+      <div class="dark-copy">
+        <div class="section-label">Appearance</div>
+        <h2>Dark mode for late-night gym floors</h2>
+        <p>GymKarta includes light and dark themes so revenue, expiring members, and action items stay easy to read —
+          day or night.</p>
+      </div>
+      <img src="assets/themes.png"
+        alt="GymKarta gym owner dashboard in dark mode and light mode on two iPhones" />
+    </div>
+  </section>
+
+  <section class="reviews-wrap" id="reviews">
+    <div class="reviews-header fade-up">
+      <div class="section-label" style="justify-content:center">Customer feedback</div>
+      <h2 class="section-title">Built around real gym owner problems</h2>
+      <p class="section-sub">Early customers use GymKarta to replace messy registers, scattered WhatsApp reminders, and
+        manual payment tracking.</p>
+    </div>
+    <div class="review-grid fade-up">
+      <article class="review-card">
+        <div class="review-person">
+          <div class="review-avatar">A</div>
+          <div><strong>Ajeet Panwar</strong><span>Gym owner</span></div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p>“The dashboard tells me exactly who has dues and who needs renewal today. I do not have to check a register
+          or remember follow-ups manually.”</p>
+      </article>
+      <article class="review-card">
+        <div class="review-person">
+          <div class="review-avatar">P</div>
+          <div><strong>Prabhakar Sharma</strong><span>Fitness studio operator</span></div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+        <p>“Adding a member, taking payment and sharing the receipt is much faster now. The pause and edit options also
+          save time when plans change.”</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="pricing-wrap" id="download">
+    <div class="fade-up">
+      <div class="section-label" style="justify-content:center">Download</div>
+      <h2 class="section-title">Start using the gym management app today</h2>
+      <p class="section-sub" style="margin:0 auto">GymKarta is live on iPhone and Android. Download it and run the gym
+        from your phone.</p>
+    </div>
+    <div class="pricing-card fade-up" style="transition-delay:.15s">
+      <div class="pricing-tag">Available on iOS &amp; Android</div>
+      <h2>Get GymKarta<br />on your phone.</h2>
+      <p>Add members, take payments, share receipts, and send WhatsApp reminders from the floor — not a desktop.</p>
+      <div class="pricing-actions">
+        <a href="https://apps.apple.com/app/gymkarta-gym-management/id6761456834" class="btn-store"
+          aria-label="Download GymKarta on the App Store">
+          <svg class="store-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+          </svg>
+          <span class="btn-store-copy"><small>Download on the</small><strong>App Store</strong></span>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.indieroots.gymetric&amp;pcampaignid=web_share"
+          class="btn-store" target="_blank" rel="noopener"
+          aria-label="Get GymKarta on Google Play">
+          <img class="store-icon" src="assets/googlePlay.png" alt="" />
+          <span class="btn-store-copy"><small>GET IT ON</small><strong>Google Play</strong></span>
+        </a>
+      </div>
+      <p class="pricing-note">Live on both stores. Built for Indian gym owners.</p>
+    </div>
+  </section>
+
+  <section class="privacy-wrap">
+    <div class="fade-up">
+      <div class="privacy-icon-wrap">✓</div>
+      <h2>Built for the way Indian gyms already work</h2>
+      <p>UPI and cash payments, WhatsApp follow-ups, rupee amounts, and a gym mobile app you can use at the front desk
+        or on the floor.</p>
+      <div class="privacy-pills">
+        <div class="privacy-pill"><span class="tick">✓</span> iOS &amp; Android</div>
+        <div class="privacy-pill"><span class="tick">✓</span> WhatsApp reminders</div>
+        <div class="privacy-pill"><span class="tick">✓</span> Receipts with your logo</div>
+        <div class="privacy-pill"><span class="tick">✓</span> Light &amp; dark themes</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-wrap" id="faq">
+    <div class="faq-header fade-up">
+      <div class="section-label" style="justify-content:center">Support</div>
+      <h2 class="section-title">Gym management app questions</h2>
+      <p class="section-sub">What gym owners ask before they leave the register behind.</p>
+    </div>
+    <div class="faq-list fade-up">
+      <div class="faq-item">
+        <button type="button">Is GymKarta available on iOS and Android?<span>+</span></button>
+        <div class="answer">Yes. Download the gym mobile app on the App Store and Google Play and run memberships from
+          either phone.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Can I send WhatsApp gym reminders from the app?<span>+</span></button>
+        <div class="answer">Yes. Send reminders for dues, expiry, and renewals through WhatsApp and push notifications,
+          so members get the message where they already are.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Does GymKarta generate payment receipts?<span>+</span></button>
+        <div class="answer">Yes. Share professional payment receipts with your gym logo, signature, and footer details.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Can GymKarta replace a paper gym register?<span>+</span></button>
+        <div class="answer">Yes. Add members, collect payments, track balances, pause plans, and act on renewals from
+          one dashboard instead of notebooks and chats.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Does the gym owner app support dark mode?<span>+</span></button>
+        <div class="answer">Yes. Switch between light and dark themes so the dashboard stays readable on a bright floor
+          or a late shift.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Is this gym management software or only a website?<span>+</span></button>
+        <div class="answer">GymKarta is a phone-first gym management app. You do not need a desktop to add a member,
+          take a payment, or send a reminder. Read more in our
+          <a href="gym-management-app.html">gym management app guide</a>.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-brand">
+            <img src="assets/app_icon.png" alt="GymKarta logo" class="brand-logo" />
+            <span class="brand-name">GymKarta</span>
+          </a>
+          <p>Gym management app for owners who work from the floor, not a desktop.</p>
+        </div>
+        <div class="footer-links-group">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#include">Includes</a>
+          <a href="#download">Download</a>
+          <a href="gym-management-app.html">Gym management app</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Legal</h4>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Download</h4>
+          <div class="footer-store-btns">
+            <a href="https://apps.apple.com/app/gymkarta-gym-management/id6761456834" class="store-btn">
+              <span><strong>App Store</strong><small>iOS</small></span>
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.indieroots.gymetric&amp;pcampaignid=web_share"
+              class="store-btn" target="_blank" rel="noopener">
+              <img class="store-icon" src="assets/googlePlay.png" alt="" />
+              <span><strong>Google Play</strong><small>Android</small></span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 GymKarta. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+        </div>
       </div>
     </div>
   </footer>
 
-  <script>
-    const html = document.documentElement;
-    const themeToggleBtn = document.getElementById('theme-toggle');
-    const showcaseImg = document.getElementById('theme-showcase-img');
-    const lightBtn = document.getElementById('light-btn');
-    const darkBtn = document.getElementById('dark-btn');
-
-    // Image assets for fallback and showcase
-    const lightScreenshot = 'assets/app_screenshot_v1.png';
-    const darkScreenshot = 'assets/app_screenshot_dark.png';
-
-    // Canvas Logic
-    const canvas = document.getElementById('sequence-canvas');
-    const context = canvas.getContext('2d');
-    const SCROLL_RANGE = 400; // Animation completes in 400px
-
-
-    const darkImagePaths = [
-      'assets/sequence/0001.png',
-      'assets/sequence/0002.png',
-      'assets/sequence/0003.png'
-    ];
-    const lightImagePaths = [
-      'assets/sequence/0004.png',
-      'assets/sequence/0005.png',
-      'assets/sequence/0006.png',
-    ];
-
-    let darkImages = [];
-    let lightImages = [];
-    let imagesLoaded = false;
-
-    // Load Image Helper
-    function loadImages(paths) {
-      return Promise.all(paths.map(path => {
-        return new Promise((resolve) => {
-          const img = new Image();
-          img.src = path;
-          img.onload = () => resolve(img);
-          img.onerror = () => resolve(null); // Handle error gracefully
-        });
-      }));
-    }
-
-    // Init Loader
-    async function initCanvas() {
-      const [darks, lights] = await Promise.all([
-        loadImages(darkImagePaths),
-        loadImages(lightImagePaths)
-      ]);
-      darkImages = darks.filter(img => img !== null);
-      lightImages = lights.filter(img => img !== null);
-      imagesLoaded = true;
-
-      // Initial render
-      updateCanvas(window.scrollY / SCROLL_RANGE);
-    }
-
-    initCanvas();
-
-    // Theme Logic
-    function setTheme(mode) {
-      if (mode === 'dark') {
-        html.classList.add('dark');
-        localStorage.setItem('theme', 'dark');
-        showcaseImg.src = darkScreenshot;
-
-        // Highlight Buttons
-        darkBtn.classList.add('bg-white', 'dark:bg-slate-700', 'shadow-sm', 'text-primary');
-        lightBtn.classList.remove('bg-white', 'dark:bg-slate-700', 'shadow-sm', 'text-primary');
-
-      } else {
-        html.classList.remove('dark');
-        localStorage.setItem('theme', 'light');
-        showcaseImg.src = lightScreenshot;
-
-        // Highlight Buttons
-        lightBtn.classList.add('bg-white', 'dark:bg-slate-700', 'shadow-sm', 'text-text-main');
-        darkBtn.classList.remove('bg-white', 'dark:bg-slate-700', 'shadow-sm', 'text-text-main');
-      }
-
-      // Force repaint canvas with new theme images
-      if (imagesLoaded) updateCanvas(window.scrollY / SCROLL_RANGE);
-    }
-
-    // Default to Light as requested
-    const savedTheme = localStorage.getItem('theme') || 'light';
-    setTheme(savedTheme);
-
-    themeToggleBtn.addEventListener('click', () => {
-      setTheme(html.classList.contains('dark') ? 'light' : 'dark');
-    });
-
-    // Notify Form
-    document.getElementById('notifyForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      const email = document.getElementById('emailInput').value;
-      const subject = "GymKarta Waitlist";
-      window.location.href = `mailto:pushkara.sharma2003@gmail.com?subject=${encodeURIComponent(subject)}&body=Add me: ${email}`;
-    });
-
-    // Canvas Render
-    function updateCanvas(scrollProgress) {
-      if (!imagesLoaded) return;
-
-      const isDark = html.classList.contains('dark');
-      const activeSet = isDark ? darkImages : lightImages;
-
-      if (activeSet.length === 0) return;
-
-      let p = Math.max(0, Math.min(1, scrollProgress));
-      const frameCount = activeSet.length;
-      const rawIndex = p * (frameCount - 1);
-      const index = Math.floor(rawIndex);
-      const nextIndex = Math.min(index + 1, frameCount - 1);
-      const blend = rawIndex - index;
-
-      const img1 = activeSet[index];
-      const img2 = activeSet[nextIndex];
-
-      if (!img1 || !img2) return;
-
-      context.clearRect(0, 0, canvas.width, canvas.height);
-
-      // Draw background white/dark to prevent transparency artifacts
-      context.fillStyle = isDark ? '#000000' : '#FFFFFF';
-      context.fillRect(0, 0, canvas.width, canvas.height);
-
-      context.globalAlpha = 1;
-      context.drawImage(img1, 0, 0, canvas.width, canvas.height);
-
-      if (index !== nextIndex) {
-        context.globalAlpha = blend;
-        context.drawImage(img2, 0, 0, canvas.width, canvas.height);
-      }
-    }
-
-    // Scroll Loop
-    window.addEventListener('scroll', () => {
-      const scrollTop = window.scrollY;
-      // Animation range
-      requestAnimationFrame(() => updateCanvas(scrollTop / SCROLL_RANGE));
-
-      // Phone translation
-      const phone = document.getElementById('hero-phone');
-      if (scrollTop < 1200) {
-        phone.style.transform = `translateY(${scrollTop * 0.2}px)`;
-      }
-    });
-
-  </script>
-
+  <script src="site.js"></script>
 </body>
 
 </html>
