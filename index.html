@@ -1,25 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-IN">
 
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GymKarta | Gym Management App for iOS &amp; Android</title>
+  <title>GymKarta: Gym Management App with WhatsApp &amp; Fingerprint Entry</title>
   <meta name="description"
-    content="GymKarta is a gym mobile app for owners: manage members, track dues, share receipts, and send WhatsApp renewal reminders from the gym floor." />
+    content="GymKarta is a free gym management app for Indian gym owners on iPhone and Android. Clients, renewals, payments, receipts, automatic WhatsApp reminders and fingerprint door access." />
   <link rel="canonical" href="https://gymkarta.indieroots.in/" />
   <link rel="icon" href="assets/app_icon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/app_icon.png" />
+  <meta name="theme-color" content="#4f46e5" />
+  <meta name="apple-itunes-app" content="app-id=6761456834" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="GymKarta" />
-  <meta property="og:title" content="GymKarta | Gym Management App for iOS &amp; Android" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:title" content="GymKarta: run your gym from your phone" />
   <meta property="og:description"
-    content="The gym owner app for memberships, payments, receipts, and WhatsApp reminders — live on iPhone and Android." />
+    content="Clients, renewals and payments in one app. WhatsApp reminders go out by themselves, and members walk in with a fingerprint." />
   <meta property="og:url" content="https://gymkarta.indieroots.in/" />
   <meta property="og:image" content="https://gymkarta.indieroots.in/assets/main.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="GymKarta | Gym Management App for iOS &amp; Android" />
+  <meta name="twitter:title" content="GymKarta: run your gym from your phone" />
   <meta name="twitter:description"
-    content="Manage members, dues, receipts, and renewals from one gym mobile app." />
+    content="Free gym management app for Indian gym owners. WhatsApp reminders and fingerprint entry when you need them." />
   <meta name="twitter:image" content="https://gymkarta.indieroots.in/assets/main.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -29,76 +33,144 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "GymKarta",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "iOS, Android",
-    "description": "Gym management app for gym owners to manage members, payments, receipts, and WhatsApp renewal reminders from a phone.",
-    "url": "https://gymkarta.indieroots.in/",
-    "image": "https://gymkarta.indieroots.in/assets/main.png",
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "INR"
-    },
-    "downloadUrl": [
-      "https://apps.apple.com/app/gymkarta-gym-management/id6761456834",
-      "https://play.google.com/store/apps/details?id=com.indieroots.gymetric"
-    ]
-  }
-  </script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
+    "@graph": [
       {
-        "@type": "Question",
-        "name": "Is GymKarta available on iOS and Android?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. GymKarta is a gym mobile app for owners on both the App Store and Google Play."
+        "@type": "Organization",
+        "@id": "https://indieroots.in/#org",
+        "name": "IndieRoots",
+        "url": "https://indieroots.in/",
+        "logo": "https://gymkarta.indieroots.in/assets/app_icon.png",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+91-93544-54113",
+          "contactType": "sales",
+          "areaServed": "IN",
+          "availableLanguage": ["en", "hi"]
         }
       },
       {
-        "@type": "Question",
-        "name": "Can I send WhatsApp gym reminders from the app?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Send reminders for dues, expiry, and renewals through WhatsApp and push notifications."
-        }
+        "@type": "WebSite",
+        "@id": "https://gymkarta.indieroots.in/#website",
+        "name": "GymKarta",
+        "url": "https://gymkarta.indieroots.in/",
+        "inLanguage": "en-IN",
+        "publisher": { "@id": "https://indieroots.in/#org" }
       },
       {
-        "@type": "Question",
-        "name": "Does GymKarta generate payment receipts?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Share professional payment receipts with your gym logo, signature, and footer details."
-        }
+        "@type": "MobileApplication",
+        "@id": "https://gymkarta.indieroots.in/#app",
+        "name": "GymKarta",
+        "alternateName": "GymKarta Gym Management",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Gym management software",
+        "operatingSystem": "iOS, Android",
+        "softwareVersion": "2.3.0",
+        "description": "Gym management app for gym owners in India. Manage clients, membership plans, renewals, freezes, payments, dues and receipts on a phone. Pro adds automatic WhatsApp messages, a WhatsApp chat inbox and staff logins with roles. Max adds fingerprint door access with eSSL and ZKTeco readers, automatic check-ins and staff attendance.",
+        "url": "https://gymkarta.indieroots.in/",
+        "image": "https://gymkarta.indieroots.in/assets/main.png",
+        "screenshot": [
+          "https://gymkarta.indieroots.in/assets/actions.png",
+          "https://gymkarta.indieroots.in/assets/members.png",
+          "https://gymkarta.indieroots.in/assets/profile.png",
+          "https://gymkarta.indieroots.in/assets/whatsapp.png"
+        ],
+        "featureList": [
+          "Unlimited clients, membership plans, renewals and freezes",
+          "Payments, dues and shareable receipts with your gym logo",
+          "Revenue dashboard and expiry alerts",
+          "Automatic WhatsApp welcome, renewal, expiry and reminder messages",
+          "WhatsApp chat with clients and message delivery log",
+          "Staff logins with roles",
+          "PDF and Excel export of reports and client lists",
+          "Fingerprint door access that only opens for active, paid members",
+          "Automatic check-ins and visit history",
+          "Staff attendance with late and absent marked",
+          "Works with eSSL and ZKTeco biometric readers"
+        ],
+        "offers": {
+          "@type": "Offer",
+          "name": "Free plan",
+          "price": "0",
+          "priceCurrency": "INR"
+        },
+        "installUrl": [
+          "https://apps.apple.com/app/gymkarta-gym-management/id6761456834",
+          "https://play.google.com/store/apps/details?id=com.indieroots.gymetric"
+        ],
+        "sameAs": [
+          "https://apps.apple.com/app/gymkarta-gym-management/id6761456834",
+          "https://play.google.com/store/apps/details?id=com.indieroots.gymetric"
+        ],
+        "publisher": { "@id": "https://indieroots.in/#org" }
       },
       {
-        "@type": "Question",
-        "name": "Can GymKarta replace a paper gym register?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Add members, collect payments, track balances, and act on renewals from one mobile dashboard instead of notebooks and chats."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Does the gym owner app support dark mode?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. GymKarta includes light and dark themes so revenue, dues, and member lists stay readable on the gym floor."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "Is GymKarta gym management software or only a website?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "GymKarta is a phone-first gym management app. You run memberships, payments, and reminders from iPhone or Android without opening a desktop."
-        }
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is GymKarta?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GymKarta is a gym management app for gym owners in India, available on iPhone and Android. It keeps clients, membership plans, renewals, payments and receipts in one place instead of a register. Paid plans add automatic WhatsApp reminders and fingerprint door access."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is GymKarta free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The Free plan includes unlimited clients, plans, renewals and freezes, payments, dues, shareable receipts, the revenue dashboard, expiry alerts and reports for any dates. Pro (WhatsApp automation and staff logins) and Max (fingerprint entry) are paid plans. Pro can be tried free for 14 days."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can GymKarta send WhatsApp reminders to gym members automatically?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, on the Pro and Max plans. GymKarta sends WhatsApp welcome, renewal and expiry messages, plus a reminder 1 to 7 days before each membership ends. Member replies come back into a WhatsApp chat inside the app, and every message shows its delivery status. WhatsApp message charges from Meta are billed separately."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does GymKarta work with biometric fingerprint machines?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, on the Max plan. GymKarta works with eSSL and ZKTeco fingerprint readers connected over Wi-Fi or a network cable. The door opens only for members with an active, paid plan, check-ins are recorded automatically, and staff attendance is marked late or absent."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can my trainers and front desk staff use GymKarta?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, on the Pro and Max plans. Add logins for trainers and front desk staff and choose what each role can see and do. The Free plan has one owner login."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need a computer to use GymKarta?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. GymKarta is a phone app for iPhone and Android. You can add a client, collect a payment, share a receipt and renew a membership from the gym floor."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does GymKarta generate payment receipts?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, on every plan. Receipts carry your gym logo, signature and footer, and you can share them with a member from your phone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much do GymKarta Pro and Max cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pro and Max are priced per gym. Message GymKarta on WhatsApp at +91 93544 54113 for a quote. The team sets up WhatsApp and the fingerprint reader for you."
+            }
+          }
+        ]
       }
     ]
   }
@@ -108,13 +180,14 @@
 <body>
   <nav>
     <a href="index.html" class="nav-brand">
-      <img src="assets/app_icon.png" alt="GymKarta logo" class="brand-logo" />
+      <img src="assets/app_icon.png" alt="GymKarta logo" class="brand-logo" width="36" height="36" />
       <span class="brand-name">GymKarta</span>
     </a>
     <div class="nav-links">
       <a href="#features">Features</a>
-      <a href="#include">Includes</a>
-      <a href="#reviews">Reviews</a>
+      <a href="#whatsapp">WhatsApp</a>
+      <a href="gym-biometric-attendance.html">Fingerprint entry</a>
+      <a href="pricing.html">Plans</a>
       <a href="#faq">FAQ</a>
       <a href="#download" class="nav-cta">Get the app</a>
     </div>
@@ -125,12 +198,11 @@
 
   <div class="mobile-menu" id="mobileMenu">
     <a href="#features" onclick="toggleMenu()">Features</a>
-    <a href="#include" onclick="toggleMenu()">Includes</a>
-    <a href="#reviews" onclick="toggleMenu()">Reviews</a>
+    <a href="#whatsapp" onclick="toggleMenu()">WhatsApp reminders</a>
+    <a href="gym-biometric-attendance.html" onclick="toggleMenu()">Fingerprint entry</a>
+    <a href="pricing.html" onclick="toggleMenu()">Plans</a>
     <a href="#faq" onclick="toggleMenu()">FAQ</a>
-    <a href="gym-management-app.html" onclick="toggleMenu()">Gym management app</a>
-    <a href="privacy.html" onclick="toggleMenu()">Privacy Policy</a>
-    <a href="terms.html" onclick="toggleMenu()">Terms &amp; Conditions</a>
+    <a href="gym-management-app.html" onclick="toggleMenu()">Gym management app guide</a>
     <a href="#download" class="mobile-cta" onclick="toggleMenu()">Get the app</a>
   </div>
 
@@ -141,11 +213,12 @@
       <div class="hero-left">
         <div class="hero-badge">
           <span class="badge-dot"></span>
-          Now live on iOS and Android
+          Free on iPhone and Android
         </div>
-        <h1>GymKarta — gym management app for owners on <span>iOS and Android</span></h1>
-        <p class="hero-sub">Add members, collect payments, generate receipts, pause memberships, clear balances, and act
-          on renewals without opening a desktop.</p>
+        <h1>Run your gym from <span>your phone</span></h1>
+        <p class="hero-sub">GymKarta is the gym management app for Indian gym owners. Clients, plans and payments in
+          one place instead of a register. WhatsApp reminders go out by themselves, and members walk in with a
+          fingerprint.</p>
         <div class="hero-actions">
           <a href="https://apps.apple.com/app/gymkarta-gym-management/id6761456834" class="btn-store"
             aria-label="Download GymKarta on the App Store">
@@ -156,71 +229,88 @@
             <span class="btn-store-copy"><small>Download on the</small><strong>App Store</strong></span>
           </a>
           <a href="https://play.google.com/store/apps/details?id=com.indieroots.gymetric&amp;pcampaignid=web_share"
-            class="btn-store" target="_blank" rel="noopener"
-            aria-label="Get GymKarta on Google Play">
-            <img class="store-icon" src="assets/googlePlay.png" alt="" />
+            class="btn-store" target="_blank" rel="noopener" aria-label="Get GymKarta on Google Play">
+            <img class="store-icon" src="assets/googlePlay.png" alt="" width="22" height="24" />
             <span class="btn-store-copy"><small>GET IT ON</small><strong>Google Play</strong></span>
           </a>
         </div>
         <div class="hero-stats">
           <div class="stat-item">
-            <span class="stat-num">iOS + Android</span>
-            <span class="stat-label">Gym mobile app, live now</span>
+            <span class="stat-num">Free</span>
+            <span class="stat-label">Unlimited clients and plans</span>
           </div>
           <div class="stat-item">
-            <span class="stat-num">Receipts</span>
-            <span class="stat-label">Logo and signature ready</span>
+            <span class="stat-num">WhatsApp</span>
+            <span class="stat-label">Reminders sent for you</span>
           </div>
           <div class="stat-item">
-            <span class="stat-num">Action items</span>
-            <span class="stat-label">Dues and expiry on home</span>
+            <span class="stat-num">Fingerprint</span>
+            <span class="stat-label">eSSL and ZKTeco readers</span>
           </div>
         </div>
       </div>
       <div class="hero-right">
         <div class="hero-visual">
-          <img src="assets/main.png"
-            alt="GymKarta gym management app showing member profile, membership list, and revenue dashboard on iPhone" />
+          <img src="assets/main.png" width="1920" height="1440" fetchpriority="high"
+            alt="GymKarta gym management app showing a member profile, the members list and the revenue dashboard on iPhone" />
+        <div class="hero-live motion-scene"
+          aria-label="Animation: a WhatsApp renewal reminder is delivered and read; a paid member's fingerprint opens the door; an expired member's fingerprint keeps it shut.">
+          <div class="live-card live-wa">
+            <span class="live-icon live-icon-wa" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 18.5 6.5 15H18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11.5z" /></svg></span>
+            <div class="live-text"><strong>Reminder sent</strong><span>Ravi Kumar · plan ends 18 Dec</span></div>
+            <span class="live-status"><svg class="live-ticks" viewBox="0 0 18 11" aria-hidden="true"><path d="M1 6l3 3 6-7" /><path d="M7 8.5l.5.5 6-7" /></svg><span class="ls ls-deliv">Delivered</span><span class="ls ls-read">Read</span></span>
+          </div>
+          <div class="live-card live-open">
+            <span class="live-icon live-print" aria-hidden="true"><svg class="lp-base" viewBox="0 0 100 120"><path d="M14 54V46C14 26 29 12 50 12s36 14 36 34v12" /><path d="M22 72V48c0-16 12-28 28-28s28 12 28 28v18" /><path d="M30 88V50c0-11 9-20 20-20s20 9 20 20v24" /><path d="M40 100V52c0-6 4-10 10-10s10 4 10 10v30" /><path d="M50 54v50" /><path d="M70 86c-1 9-3 15-6 22" /><path d="M78 76c0 12-3 24-8 34" /></svg><svg class="lp-fill" viewBox="0 0 100 120"><path d="M14 54V46C14 26 29 12 50 12s36 14 36 34v12" /><path d="M22 72V48c0-16 12-28 28-28s28 12 28 28v18" /><path d="M30 88V50c0-11 9-20 20-20s20 9 20 20v24" /><path d="M40 100V52c0-6 4-10 10-10s10 4 10 10v30" /><path d="M50 54v50" /><path d="M70 86c-1 9-3 15-6 22" /><path d="M78 76c0 12-3 24-8 34" /></svg></span>
+            <div class="live-text"><strong>Door opened</strong><span>Ravi Kumar · Monthly plan</span></div>
+            <span class="live-pill ok">Paid</span>
+          </div>
+          <div class="live-card live-shut">
+            <span class="live-icon live-print" aria-hidden="true"><svg class="lp-base" viewBox="0 0 100 120"><path d="M14 54V46C14 26 29 12 50 12s36 14 36 34v12" /><path d="M22 72V48c0-16 12-28 28-28s28 12 28 28v18" /><path d="M30 88V50c0-11 9-20 20-20s20 9 20 20v24" /><path d="M40 100V52c0-6 4-10 10-10s10 4 10 10v30" /><path d="M50 54v50" /><path d="M70 86c-1 9-3 15-6 22" /><path d="M78 76c0 12-3 24-8 34" /></svg><svg class="lp-fill" viewBox="0 0 100 120"><path d="M14 54V46C14 26 29 12 50 12s36 14 36 34v12" /><path d="M22 72V48c0-16 12-28 28-28s28 12 28 28v18" /><path d="M30 88V50c0-11 9-20 20-20s20 9 20 20v24" /><path d="M40 100V52c0-6 4-10 10-10s10 4 10 10v30" /><path d="M50 54v50" /><path d="M70 86c-1 9-3 15-6 22" /><path d="M78 76c0 12-3 24-8 34" /></svg></span>
+            <div class="live-text"><strong>Door stays shut</strong><span>Amit Singh · plan ended 3 Dec</span></div>
+            <span class="live-pill no">Due</span>
+          </div>
+        </div>
         </div>
       </div>
     </div>
   </header>
 
   <div class="problem-bar">
-    <p>Tired of <strong>paper registers, scattered WhatsApp chats, and guessing who owes dues?</strong> GymKarta is a
-      gym owner app that keeps members, payments, and renewals on one mobile dashboard.</p>
+    <p>Still running the gym from a <strong>register, a dues notebook and a WhatsApp list of who to call?</strong>
+      GymKarta keeps clients, payments and renewals in one app, and tells you who to act on today.</p>
   </div>
 
   <section class="include-wrap" id="include">
     <div class="features-header fade-up">
       <div class="section-label" style="justify-content:center">Product tour</div>
-      <h2 class="section-title">What a gym mobile app should include</h2>
-      <p class="section-sub">Membership management, payments, and the next action — without switching to a desktop.</p>
+      <h2 class="section-title">Everything the front desk does, on one phone</h2>
+      <p class="section-sub">Every plan includes these, with no limit on clients.</p>
     </div>
     <div class="include-layout fade-up">
       <div class="include-phone">
-        <img id="includePhone" src="assets/profile.png"
-          alt="GymKarta member profile with plan, payments, and WhatsApp contact" />
+        <img id="includePhone" src="assets/actions.png" width="1920" height="1440" loading="lazy"
+          alt="GymKarta home screen with this month's revenue, expiring members and today's collection" />
         <div class="include-dots" id="includeDots"></div>
       </div>
       <div class="include-cards">
-        <button class="include-card is-active" type="button" aria-pressed="true" data-src="assets/profile.png">
-          <h3>Member profile in one tap</h3>
-          <p>See plan, days left, balance due, payments, and WhatsApp contact without flipping through a register.</p>
+        <button class="include-card is-active" type="button" aria-pressed="true" data-src="assets/actions.png">
+          <h3>Know what you earn</h3>
+          <p>Today's collection, this month's revenue and your best-selling plans at a glance, next to who is expiring
+            and who needs a call.</p>
         </button>
         <button class="include-card" type="button" aria-pressed="false" data-src="assets/members.png">
-          <h3>Membership list you can search</h3>
-          <p>Find members by name or phone. Filter active, expiring, and overdue so follow-ups happen the same day.</p>
+          <h3>Every client, one list</h3>
+          <p>Search by name or phone, and filter active, expiring, expired and trial members.</p>
         </button>
-        <button class="include-card" type="button" aria-pressed="false" data-src="assets/actions.png">
-          <h3>Revenue and action dashboard</h3>
-          <p>Monthly revenue, expiring memberships, and expired members sit on the home screen with clear next steps.
-          </p>
+        <button class="include-card" type="button" aria-pressed="false" data-src="assets/profile.png">
+          <h3>Renewals without the guesswork</h3>
+          <p>Plan, balance due, days left and every payment on the client profile. Renew, upgrade or freeze in a
+            tap.</p>
         </button>
         <button class="include-card" type="button" aria-pressed="false" data-src="assets/renew.png">
-          <h3>Payments, pause, and renew</h3>
-          <p>Record UPI or cash, pause a plan, edit pricing, and keep payment history with the member — not in a chat
-            thread.</p>
+          <h3>Payments, dues and receipts</h3>
+          <p>Record UPI or cash, clear balances, and share a receipt with your gym logo and signature.</p>
         </button>
       </div>
     </div>
@@ -228,9 +318,9 @@
 
   <section class="features-wrap" id="features">
     <div class="features-header fade-up">
-      <h2 class="section-title">Why gym owners choose GymKarta</h2>
-      <p class="section-sub">A gym management app built for daily floor work: revenue, dues, member status, and the next
-        reminder.</p>
+      <h2 class="section-title">Why gym owners switch to GymKarta</h2>
+      <p class="section-sub">Built for the way Indian gyms already work: UPI and cash, WhatsApp, rupee amounts, and an
+        owner who is on the floor, not at a desk.</p>
     </div>
     <div class="features-grid">
       <div class="feat-card fade-up">
@@ -240,10 +330,11 @@
             <path d="M8 10h8M8 14h5" />
           </svg>
         </div>
-        <h3>Actionable dashboard</h3>
-        <p>See revenue, outstanding balances, and expiring memberships with clear action buttons on the home screen.</p>
+        <h3>A home screen that tells you what to do</h3>
+        <p>Members expiring this week, recently expired members and outstanding dues, each with a button to act on
+          it.</p>
       </div>
-      <div class="feat-card fade-up" style="transition-delay:.05s">
+      <div class="feat-card fade-up">
         <div class="feat-icon">
           <svg viewBox="0 0 24 24">
             <circle cx="9" cy="8" r="3" />
@@ -251,71 +342,191 @@
             <path d="M17 8h4M19 6v4" />
           </svg>
         </div>
-        <h3>Fast member onboarding</h3>
-        <p>Add personal details, assign a plan, and collect payment through a guided mobile flow.</p>
+        <h3>New members in three steps</h3>
+        <p>Name, membership and payment, then they are in. Add family members on the same plan.</p>
       </div>
-      <div class="feat-card fade-up" style="transition-delay:.1s">
-        <div class="feat-icon">
-          <svg viewBox="0 0 24 24">
-            <path d="M7 3.5h7.5L19 8v12.5H7z" />
-            <path d="M14.5 3.5V8H19" />
-            <path d="M10 12h6M10 16h6" />
-          </svg>
-        </div>
-        <h3>Receipt generation</h3>
-        <p>Share professional payment receipts with your gym logo, signature, and footer details.</p>
-      </div>
-      <div class="feat-card fade-up" style="transition-delay:.15s">
+      <div class="feat-card fade-up">
         <div class="feat-icon">
           <svg viewBox="0 0 24 24">
             <path d="M5 18.5 6.5 15H18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11.5z" />
           </svg>
         </div>
-        <h3>WhatsApp and push reminders</h3>
-        <p>Send reminders for dues, expiry, and renewals through WhatsApp and push notifications.</p>
+        <h3>WhatsApp reminders, handled <span class="plan-chip">Pro</span></h3>
+        <p>Welcome, renewal and expiry messages, plus a reminder before each plan ends, with delivery status on every
+          message.</p>
       </div>
-      <div class="feat-card fade-up" style="transition-delay:.2s">
+      <div class="feat-card fade-up">
         <div class="feat-icon">
           <svg viewBox="0 0 24 24">
-            <circle cx="12" cy="12" r="8" />
-            <path d="M12 8v4l3 2" />
+            <path d="M12 3a7 7 0 0 0-7 7v3" />
+            <path d="M19 13v-3a7 7 0 0 0-3-5.7" />
+            <path d="M9 21c1-2 1.5-4.5 1.5-8a1.5 1.5 0 0 1 3 0c0 2-.2 4-.7 6" />
+            <path d="M8.5 10.5A3.5 3.5 0 0 1 15.5 10c0 4-.5 7-1.8 10" />
           </svg>
         </div>
-        <h3>Clear customer balances</h3>
-        <p>Track pending dues, record payments, and clear balances without hunting through notebooks or chats.</p>
+        <h3>Fingerprint at the door <span class="plan-chip">Max</span></h3>
+        <p>The door opens only for active, paid members. No QR codes to pass around and no phone needed.</p>
       </div>
-      <div class="feat-card fade-up" style="transition-delay:.25s">
+      <div class="feat-card fade-up">
         <div class="feat-icon">
           <svg viewBox="0 0 24 24">
-            <rect x="4" y="5" width="16" height="16" rx="2" />
-            <path d="M8 3v4M16 3v4M4 11h16" />
+            <circle cx="8" cy="8" r="3" />
+            <circle cx="17" cy="9" r="2.5" />
+            <path d="M3 19c.5-3 2.5-4.5 5-4.5s4.5 1.5 5 4.5M14 18.5c.3-2 1.5-3.2 3-3.2s2.7 1.2 3 3.2" />
           </svg>
         </div>
-        <h3>Renew, pause, and edit plans</h3>
-        <p>Update membership duration, pricing, pauses, and renewals while keeping payment history organized.</p>
+        <h3>Logins for your staff <span class="plan-chip">Pro</span></h3>
+        <p>Trainers and front desk get their own login. You choose what each role can see, like revenue.</p>
+      </div>
+      <div class="feat-card fade-up">
+        <div class="feat-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
+          </svg>
+        </div>
+        <h3>Reports for any dates</h3>
+        <p>Revenue and collections for any period. Download reports and client lists as PDF or Excel on Pro.</p>
       </div>
     </div>
   </section>
 
-  <section class="darkmode-wrap" id="dark-mode">
+  <section class="darkmode-wrap" id="whatsapp">
     <div class="darkmode-layout fade-up">
       <div class="dark-copy">
-        <div class="section-label">Appearance</div>
-        <h2>Dark mode for late-night gym floors</h2>
-        <p>GymKarta includes light and dark themes so revenue, expiring members, and action items stay easy to read —
-          day or night.</p>
+        <div class="section-label">WhatsApp automation · Pro</div>
+        <h2>Reminders go out on WhatsApp</h2>
+        <p>Renewal reminders and receipts reach your clients on WhatsApp by themselves, and their replies come back to
+          you in the app. See what was sent, delivered and read, so you stop chasing renewals by hand.</p>
+        <p style="margin-top:1rem"><a href="whatsapp-reminders-for-gyms.html" style="color:var(--accent);font-weight:600">How
+            WhatsApp reminders work →</a></p>
       </div>
-      <img src="assets/themes.png"
-        alt="GymKarta gym owner dashboard in dark mode and light mode on two iPhones" />
+      <div class="wa-visual">
+        <img src="assets/whatsapp-phone.webp" width="700" height="1320" loading="lazy"
+          alt="GymKarta WhatsApp messages screen showing delivered and read renewal reminders for gym members" />
+        <figure class="wa-scene motion-scene"
+        aria-label="Animation: an automatic renewal reminder is sent, delivered and read on WhatsApp, then the member replies.">
+        <div class="wa-head" aria-hidden="true"><span class="wa-avatar">R</span>
+          <div><strong>Ravi Kumar</strong><span>Monthly plan</span></div>
+        </div>
+        <div class="wa-body">
+          <div class="wa-bubble wa-out">Hi Ravi, your monthly plan ends on 18 Dec. Reply here to renew.
+            <span class="wa-meta">9:00 AM <svg class="wa-ticks" viewBox="0 0 18 11" aria-hidden="true"><path class="tick-1" d="M1 6l3 3 6-7" /><path class="tick-2" d="M7 8.5l.5.5 6-7" /></svg></span>
+          </div>
+          <div class="wa-bubble wa-in">I'll renew tomorrow.<span class="wa-meta">9:14 AM</span></div>
+        </div>
+        <div class="wa-status"><span class="s-sent">Sent</span><span class="s-deliv">Delivered</span><span class="s-read">Read · reply in the app</span></div>
+      </figure>
+      </div>
     </div>
+  </section>
+
+  <section class="features-wrap" id="fingerprint">
+    <div class="features-header fade-up">
+      <div class="section-label" style="justify-content:center">Fingerprint entry · Max</div>
+      <h2 class="section-title">A door that enforces your fees</h2>
+      <p class="section-sub">Members walk in with a fingerprint on your gym's reader. Once a plan ends, the door stays
+        shut, so the front desk never has to argue about dues.</p>
+    </div>
+    <figure class="door-scene motion-scene"
+      aria-label="Animation: an active member scans a fingerprint and the door opens. A member whose plan has ended scans and the door stays shut.">
+      <div class="door-reader" aria-hidden="true">
+        <div class="door-print">
+          <svg class="print-base" viewBox="0 0 100 120"><path d="M14 54V46C14 26 29 12 50 12s36 14 36 34v12" /><path d="M22 72V48c0-16 12-28 28-28s28 12 28 28v18" /><path d="M30 88V50c0-11 9-20 20-20s20 9 20 20v24" /><path d="M40 100V52c0-6 4-10 10-10s10 4 10 10v30" /><path d="M50 54v50" /><path d="M70 86c-1 9-3 15-6 22" /><path d="M78 76c0 12-3 24-8 34" /><path d="M20 88c2 7 5 13 9 19" /></svg>
+          <svg class="print-fill" viewBox="0 0 100 120"><path d="M14 54V46C14 26 29 12 50 12s36 14 36 34v12" /><path d="M22 72V48c0-16 12-28 28-28s28 12 28 28v18" /><path d="M30 88V50c0-11 9-20 20-20s20 9 20 20v24" /><path d="M40 100V52c0-6 4-10 10-10s10 4 10 10v30" /><path d="M50 54v50" /><path d="M70 86c-1 9-3 15-6 22" /><path d="M78 76c0 12-3 24-8 34" /><path d="M20 88c2 7 5 13 9 19" /></svg>
+          <span class="print-scan"></span>
+        </div>
+        <span class="door-led"></span>
+        <span class="door-reader-name">Front door reader</span>
+      </div>
+      <ol class="door-log">
+        <li class="door-row is-open">
+          <div><strong>Ravi Kumar</strong><span>Monthly plan · 18 days left</span></div>
+          <em>Door opened</em>
+        </li>
+        <li class="door-row is-shut">
+          <div><strong>Amit Singh</strong><span>Plan ended on 3 Dec</span></div>
+          <em>Door stays shut</em>
+        </li>
+      </ol>
+    </figure>
+    <div class="features-grid" style="margin-top:1.5rem">
+      <div class="feat-card fade-up">
+        <h3>Paid members only</h3>
+        <p>The reader opens the door for active, paid members. Expired plans are locked out automatically.</p>
+      </div>
+      <div class="feat-card fade-up">
+        <h3>Check-ins and visits</h3>
+        <p>Every entry is a check-in. See each member's visit history and who has stopped coming.</p>
+      </div>
+      <div class="feat-card fade-up">
+        <h3>Staff attendance</h3>
+        <p>Staff punch in on the same reader. Late and absent are marked for each shift.</p>
+      </div>
+    </div>
+    <p class="plans-note">Works with eSSL and ZKTeco readers on Wi-Fi or a network cable.
+      <a href="gym-biometric-attendance.html">Read the fingerprint entry guide</a>.</p>
+  </section>
+
+  <section class="plans-wrap" id="plans">
+    <div class="features-header fade-up" style="text-align:center">
+      <div class="section-label" style="justify-content:center">Plans</div>
+      <h2 class="section-title">Start free. Upgrade when you need it.</h2>
+      <p class="section-sub">The Free plan runs the front desk. Pro and Max add WhatsApp and the fingerprint door.</p>
+    </div>
+    <div class="plans-grid fade-up">
+      <div class="plan-card">
+        <div class="plan-name">Free</div>
+        <div class="plan-price">₹0</div>
+        <p class="plan-pitch">Run the front desk from your phone.</p>
+        <ul class="plan-points">
+          <li>Unlimited clients, plans, renewals and freezes</li>
+          <li>Payments, dues and receipts you can share</li>
+          <li>Revenue dashboard and expiry alerts</li>
+          <li>Revenue and reports for any dates</li>
+        </ul>
+        <a class="plan-cta is-primary" href="#download">Download free</a>
+      </div>
+      <div class="plan-card is-featured">
+        <div class="plan-name">Pro <span class="plan-chip">14-day free trial</span></div>
+        <div class="plan-price">WhatsApp automation</div>
+        <p class="plan-pitch">Stop chasing renewals by hand.</p>
+        <div class="plan-lead">Everything in Free, plus</div>
+        <ul class="plan-points">
+          <li>Automatic WhatsApp welcome, renewal and expiry messages, plus a reminder before each membership ends</li>
+          <li>WhatsApp chat with clients and a full message log</li>
+          <li>Logins for trainers and front desk, with roles</li>
+          <li>Download reports and client lists as PDF or Excel</li>
+        </ul>
+        <a class="plan-cta is-whatsapp"
+          href="https://wa.me/919354454113?text=Hi%2C%20I%27d%20like%20to%20try%20GymKarta%20Pro%20for%20my%20gym."
+          target="_blank" rel="noopener">Talk to us on WhatsApp</a>
+      </div>
+      <div class="plan-card">
+        <div class="plan-name">Max</div>
+        <div class="plan-price">WhatsApp + fingerprint entry</div>
+        <p class="plan-pitch">Fingerprint entry that enforces your fees.</p>
+        <div class="plan-lead">Everything in Pro, plus</div>
+        <ul class="plan-points">
+          <li>Door opens only for active, paid members</li>
+          <li>Automatic check-ins and visit history</li>
+          <li>Staff attendance with late and absent marked</li>
+          <li>Works with eSSL and ZKTeco readers on Wi-Fi or a network cable</li>
+        </ul>
+        <a class="plan-cta"
+          href="https://wa.me/919354454113?text=Hi%2C%20I%27d%20like%20to%20know%20about%20GymKarta%20Max%20and%20fingerprint%20entry."
+          target="_blank" rel="noopener">Ask about Max</a>
+      </div>
+    </div>
+    <p class="plans-note">We set up WhatsApp and the reader for you. WhatsApp message charges from Meta are extra.
+      <a href="pricing.html">Compare plans in detail</a>.</p>
   </section>
 
   <section class="reviews-wrap" id="reviews">
     <div class="reviews-header fade-up">
       <div class="section-label" style="justify-content:center">Customer feedback</div>
       <h2 class="section-title">Built around real gym owner problems</h2>
-      <p class="section-sub">Early customers use GymKarta to replace messy registers, scattered WhatsApp reminders, and
-        manual payment tracking.</p>
+      <p class="section-sub">Gym owners use GymKarta to replace registers, scattered WhatsApp follow-ups and manual
+        payment tracking.</p>
     </div>
     <div class="review-grid fade-up">
       <article class="review-card">
@@ -339,17 +550,69 @@
     </div>
   </section>
 
-  <section class="pricing-wrap" id="download">
-    <div class="fade-up">
-      <div class="section-label" style="justify-content:center">Download</div>
-      <h2 class="section-title">Start using the gym management app today</h2>
-      <p class="section-sub" style="margin:0 auto">GymKarta is live on iPhone and Android. Download it and run the gym
-        from your phone.</p>
+  <section class="faq-wrap" id="faq">
+    <div class="faq-header fade-up">
+      <div class="section-label" style="justify-content:center">FAQ</div>
+      <h2 class="section-title">Gym management app questions</h2>
+      <p class="section-sub">What gym owners ask before they leave the register behind.</p>
     </div>
-    <div class="pricing-card fade-up" style="transition-delay:.15s">
-      <div class="pricing-tag">Available on iOS &amp; Android</div>
+    <div class="faq-list fade-up">
+      <div class="faq-item">
+        <button type="button">What is GymKarta?<span>+</span></button>
+        <div class="answer">GymKarta is a gym management app for gym owners in India, available on iPhone and Android.
+          It keeps clients, membership plans, renewals, payments and receipts in one place instead of a register. Paid
+          plans add automatic WhatsApp reminders and fingerprint door access.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Is GymKarta free?<span>+</span></button>
+        <div class="answer">Yes. The Free plan includes unlimited clients, plans, renewals and freezes, payments, dues,
+          shareable receipts, the revenue dashboard, expiry alerts and reports for any dates. Pro (WhatsApp automation
+          and staff logins) and Max (fingerprint entry) are paid plans. Pro can be tried free for 14 days. See
+          <a href="pricing.html">plans</a>.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Can GymKarta send WhatsApp reminders to gym members automatically?<span>+</span></button>
+        <div class="answer">Yes, on the Pro and Max plans. GymKarta sends WhatsApp welcome, renewal and expiry
+          messages, plus a reminder 1 to 7 days before each membership ends. Member replies come back into a WhatsApp
+          chat inside the app, and every message shows its delivery status. WhatsApp message charges from Meta are
+          billed separately. <a href="whatsapp-reminders-for-gyms.html">More on WhatsApp reminders</a>.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Does GymKarta work with biometric fingerprint machines?<span>+</span></button>
+        <div class="answer">Yes, on the Max plan. GymKarta works with eSSL and ZKTeco fingerprint readers connected
+          over Wi-Fi or a network cable. The door opens only for members with an active, paid plan, check-ins are
+          recorded automatically, and staff attendance is marked late or absent.
+          <a href="gym-biometric-attendance.html">More on fingerprint entry</a>.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Can my trainers and front desk staff use GymKarta?<span>+</span></button>
+        <div class="answer">Yes, on the Pro and Max plans. Add logins for trainers and front desk staff and choose what
+          each role can see and do. The Free plan has one owner login.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Do I need a computer to use GymKarta?<span>+</span></button>
+        <div class="answer">No. GymKarta is a phone app for iPhone and Android. You can add a client, collect a
+          payment, share a receipt and renew a membership from the gym floor.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Does GymKarta generate payment receipts?<span>+</span></button>
+        <div class="answer">Yes, on every plan. Receipts carry your gym logo, signature and footer, and you can share
+          them with a member from your phone.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">How much do GymKarta Pro and Max cost?<span>+</span></button>
+        <div class="answer">Pro and Max are priced per gym. Message us on WhatsApp at
+          <a href="https://wa.me/919354454113" target="_blank" rel="noopener">+91 93544 54113</a> for a quote. We set
+          up WhatsApp and the fingerprint reader for you.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing-wrap" id="download">
+    <div class="pricing-card fade-up">
+      <div class="pricing-tag">Free on iOS &amp; Android</div>
       <h2>Get GymKarta<br />on your phone.</h2>
-      <p>Add members, take payments, share receipts, and send WhatsApp reminders from the floor — not a desktop.</p>
+      <p>Add your clients and plans today. Turn on WhatsApp reminders and the fingerprint door when you are ready.</p>
       <div class="pricing-actions">
         <a href="https://apps.apple.com/app/gymkarta-gym-management/id6761456834" class="btn-store"
           aria-label="Download GymKarta on the App Store">
@@ -360,69 +623,12 @@
           <span class="btn-store-copy"><small>Download on the</small><strong>App Store</strong></span>
         </a>
         <a href="https://play.google.com/store/apps/details?id=com.indieroots.gymetric&amp;pcampaignid=web_share"
-          class="btn-store" target="_blank" rel="noopener"
-          aria-label="Get GymKarta on Google Play">
-          <img class="store-icon" src="assets/googlePlay.png" alt="" />
+          class="btn-store" target="_blank" rel="noopener" aria-label="Get GymKarta on Google Play">
+          <img class="store-icon" src="assets/googlePlay.png" alt="" width="22" height="24" />
           <span class="btn-store-copy"><small>GET IT ON</small><strong>Google Play</strong></span>
         </a>
       </div>
-      <p class="pricing-note">Live on both stores. Built for Indian gym owners.</p>
-    </div>
-  </section>
-
-  <section class="privacy-wrap">
-    <div class="fade-up">
-      <div class="privacy-icon-wrap">✓</div>
-      <h2>Built for the way Indian gyms already work</h2>
-      <p>UPI and cash payments, WhatsApp follow-ups, rupee amounts, and a gym mobile app you can use at the front desk
-        or on the floor.</p>
-      <div class="privacy-pills">
-        <div class="privacy-pill"><span class="tick">✓</span> iOS &amp; Android</div>
-        <div class="privacy-pill"><span class="tick">✓</span> WhatsApp reminders</div>
-        <div class="privacy-pill"><span class="tick">✓</span> Receipts with your logo</div>
-        <div class="privacy-pill"><span class="tick">✓</span> Light &amp; dark themes</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="faq-wrap" id="faq">
-    <div class="faq-header fade-up">
-      <div class="section-label" style="justify-content:center">Support</div>
-      <h2 class="section-title">Gym management app questions</h2>
-      <p class="section-sub">What gym owners ask before they leave the register behind.</p>
-    </div>
-    <div class="faq-list fade-up">
-      <div class="faq-item">
-        <button type="button">Is GymKarta available on iOS and Android?<span>+</span></button>
-        <div class="answer">Yes. Download the gym mobile app on the App Store and Google Play and run memberships from
-          either phone.</div>
-      </div>
-      <div class="faq-item">
-        <button type="button">Can I send WhatsApp gym reminders from the app?<span>+</span></button>
-        <div class="answer">Yes. Send reminders for dues, expiry, and renewals through WhatsApp and push notifications,
-          so members get the message where they already are.</div>
-      </div>
-      <div class="faq-item">
-        <button type="button">Does GymKarta generate payment receipts?<span>+</span></button>
-        <div class="answer">Yes. Share professional payment receipts with your gym logo, signature, and footer details.
-        </div>
-      </div>
-      <div class="faq-item">
-        <button type="button">Can GymKarta replace a paper gym register?<span>+</span></button>
-        <div class="answer">Yes. Add members, collect payments, track balances, pause plans, and act on renewals from
-          one dashboard instead of notebooks and chats.</div>
-      </div>
-      <div class="faq-item">
-        <button type="button">Does the gym owner app support dark mode?<span>+</span></button>
-        <div class="answer">Yes. Switch between light and dark themes so the dashboard stays readable on a bright floor
-          or a late shift.</div>
-      </div>
-      <div class="faq-item">
-        <button type="button">Is this gym management software or only a website?<span>+</span></button>
-        <div class="answer">GymKarta is a phone-first gym management app. You do not need a desktop to add a member,
-          take a payment, or send a reminder. Read more in our
-          <a href="gym-management-app.html">gym management app guide</a>.</div>
-      </div>
+      <p class="pricing-note">Made in India by IndieRoots for Indian gym owners.</p>
     </div>
   </section>
 
@@ -431,7 +637,7 @@
       <div class="footer-top">
         <div class="footer-brand">
           <a href="index.html" class="nav-brand">
-            <img src="assets/app_icon.png" alt="GymKarta logo" class="brand-logo" />
+            <img src="assets/app_icon.png" alt="GymKarta logo" class="brand-logo" width="36" height="36" />
             <span class="brand-name">GymKarta</span>
           </a>
           <p>Gym management app for owners who work from the floor, not a desktop.</p>
@@ -439,9 +645,15 @@
         <div class="footer-links-group">
           <h4>Product</h4>
           <a href="#features">Features</a>
-          <a href="#include">Includes</a>
-          <a href="#download">Download</a>
-          <a href="gym-management-app.html">Gym management app</a>
+          <a href="pricing.html">Plans</a>
+          <a href="whatsapp-reminders-for-gyms.html">WhatsApp reminders</a>
+          <a href="gym-biometric-attendance.html">Fingerprint entry</a>
+          <a href="gym-management-app.html">Gym management app guide</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>IndieRoots</h4>
+          <a href="https://indieroots.in/">IndieRoots studio</a>
+          <a href="https://rentvelo.indieroots.in/">RentVelo rent management</a>
         </div>
         <div class="footer-links-group">
           <h4>Legal</h4>
@@ -456,14 +668,14 @@
             </a>
             <a href="https://play.google.com/store/apps/details?id=com.indieroots.gymetric&amp;pcampaignid=web_share"
               class="store-btn" target="_blank" rel="noopener">
-              <img class="store-icon" src="assets/googlePlay.png" alt="" />
+              <img class="store-icon" src="assets/googlePlay.png" alt="" width="22" height="24" />
               <span><strong>Google Play</strong><small>Android</small></span>
             </a>
           </div>
         </div>
       </div>
       <div class="footer-bottom">
-        <p class="footer-copy">© 2026 GymKarta. All rights reserved.</p>
+        <p class="footer-copy">© 2026 GymKarta by IndieRoots. All rights reserved.</p>
         <div class="footer-legal">
           <a href="privacy.html">Privacy</a>
           <a href="terms.html">Terms</a>

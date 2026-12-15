@@ -2,22 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gymkarta.indieroots.in/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://gymkarta.indieroots.in/pricing.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://gymkarta.indieroots.in/whatsapp-reminders-for-gyms.html</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
+    <loc>https://gymkarta.indieroots.in/gym-biometric-attendance.html</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://gymkarta.indieroots.in/gym-management-app.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://gymkarta.indieroots.in/privacy.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <lastmod>2026-09-23</lastmod>
   </url>
   <url>
     <loc>https://gymkarta.indieroots.in/terms.html</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <lastmod>2026-09-23</lastmod>
   </url>
 </urlset>

@@ -1,0 +1,29 @@
+# GymKarta
+
+> GymKarta is a gym management app for gym owners in India, on iPhone and Android, made by IndieRoots. It replaces the paper register: clients, membership plans, renewals, freezes, payments, dues and receipts in one app. The Free plan has unlimited clients. Pro adds automatic WhatsApp reminders and staff logins. Max adds fingerprint door access with eSSL and ZKTeco readers.
+
+## Plans
+
+- Free (₹0): unlimited clients, plans, renewals and freezes; payments, dues and shareable receipts with the gym logo; revenue dashboard and expiry alerts; revenue and reports for any dates. One owner login.
+- Pro (priced per gym, 14-day free trial): everything in Free, plus automatic WhatsApp welcome, renewal and expiry messages and a reminder 1 to 7 days before each membership ends; WhatsApp chat with clients and a message log with delivery status; logins for trainers and front desk with roles; PDF and Excel export of reports and client lists.
+- Max (priced per gym): everything in Pro, plus a fingerprint door that opens only for active, paid members; automatic check-ins and visit history; staff attendance with late and absent marked. Works with eSSL and ZKTeco readers on Wi-Fi or a network cable.
+- WhatsApp message charges from Meta are billed separately. The GymKarta team sets up WhatsApp and the reader.
+- Contact for Pro and Max: WhatsApp or call +91 93544 54113.
+
+## Pages
+
+- [Home](https://gymkarta.indieroots.in/): product overview, features and FAQ
+- [Plans and pricing](https://gymkarta.indieroots.in/pricing.html): Free, Pro and Max compared
+- [WhatsApp reminders for gyms](https://gymkarta.indieroots.in/whatsapp-reminders-for-gyms.html): which messages are sent automatically and how to set it up
+- [Fingerprint door access and biometric attendance](https://gymkarta.indieroots.in/gym-biometric-attendance.html): eSSL and ZKTeco readers, check-ins, staff attendance
+- [Gym management app guide](https://gymkarta.indieroots.in/gym-management-app.html): what a gym app should do for an Indian gym
+
+## Download
+
+- [App Store](https://apps.apple.com/app/gymkarta-gym-management/id6761456834)
+- [Google Play](https://play.google.com/store/apps/details?id=com.indieroots.gymetric)
+
+## Limits
+
+- One gym per account; no multi-branch, lockers or point-of-sale.
+- English only.

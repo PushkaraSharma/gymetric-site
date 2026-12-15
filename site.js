@@ -88,3 +88,15 @@ document.querySelectorAll(".fade-up").forEach(function (el) {
     obs.observe(el);
   }
 });
+
+// Pause looping motion scenes while they are off screen.
+if ("IntersectionObserver" in window) {
+  var sceneObs = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      entry.target.classList.toggle("is-paused", !entry.isIntersecting);
+    });
+  });
+  document.querySelectorAll(".motion-scene").forEach(function (el) {
+    sceneObs.observe(el);
+  });
+}
