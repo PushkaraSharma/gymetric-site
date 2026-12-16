@@ -1468,6 +1468,16 @@ footer {
   margin: 1.5rem 0 0.4rem;
 }
 
+.guide-content .msg-template {
+  background: var(--surface2);
+  border-left: 3px solid #128c4a;
+  border-radius: 0 12px 12px 0;
+  padding: 1rem 1.2rem;
+  margin: 0.5rem 0 1.25rem;
+  color: var(--text);
+  line-height: 1.7;
+}
+
 .related-links {
   display: flex;
   flex-wrap: wrap;
