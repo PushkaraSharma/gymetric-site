@@ -1452,6 +1452,21 @@ footer {
   color: #334155;
 }
 
+.guide-content .table-scroll {
+  overflow-x: auto;
+  margin: 1rem 0 1.5rem;
+}
+
+.guide-content .table-scroll table {
+  width: max-content;
+  min-width: 100%;
+  margin: 0;
+}
+
+.guide-content .table-scroll td {
+  max-width: 14rem;
+}
+
 .guide-content ol {
   margin: 0 0 1.25rem 1.25rem;
   color: #334155;

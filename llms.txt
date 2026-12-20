@@ -16,6 +16,7 @@
 - [Plans and pricing](https://gymkarta.indieroots.in/pricing.html): Free, Pro and Max compared
 - [WhatsApp reminders for gyms](https://gymkarta.indieroots.in/whatsapp-reminders-for-gyms.html): which messages are sent automatically and how to set it up
 - [WhatsApp message templates for gym renewals](https://gymkarta.indieroots.in/whatsapp-renewal-message-templates-for-gyms.html): copy-paste welcome, renewal, expiry, overdue and win-back messages
+- [Gym membership register format](https://gymkarta.indieroots.in/gym-membership-register-format.html): columns, filled sample, dues page and daily routine
 - [Fingerprint door access and biometric attendance](https://gymkarta.indieroots.in/gym-biometric-attendance.html): eSSL and ZKTeco readers, check-ins, staff attendance
 - [Gym management app guide](https://gymkarta.indieroots.in/gym-management-app.html): what a gym app should do for an Indian gym
 
