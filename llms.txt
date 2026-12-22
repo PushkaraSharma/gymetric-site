@@ -19,6 +19,7 @@
 - [Gym membership register format](https://gymkarta.indieroots.in/gym-membership-register-format.html): columns, filled sample, dues page and daily routine
 - [How to collect gym fees on time](https://gymkarta.indieroots.in/collect-gym-fees-on-time.html): fee rules at joining, reminder schedule, part payments and late members
 - [Fingerprint door access and biometric attendance](https://gymkarta.indieroots.in/gym-biometric-attendance.html): eSSL and ZKTeco readers, check-ins, staff attendance
+- [eSSL vs ZKTeco for gyms](https://gymkarta.indieroots.in/essl-vs-zkteco-for-gyms.html): how to choose a fingerprint reader for a gym door, dealer checklist
 - [Gym management app guide](https://gymkarta.indieroots.in/gym-management-app.html): what a gym app should do for an Indian gym
 
 ## Download
