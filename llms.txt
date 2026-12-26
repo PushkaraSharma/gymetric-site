@@ -27,6 +27,11 @@
 - [App Store](https://apps.apple.com/app/gymkarta-gym-management/id6761456834)
 - [Google Play](https://play.google.com/store/apps/details?id=com.indieroots.gymetric)
 
+## Social
+
+- [Instagram](https://www.instagram.com/gymkarta.app/): gym tips in simple Hinglish
+- [YouTube](https://www.youtube.com/@GymKarta): short gym explainers in Hinglish
+
 ## Limits
 
 - One gym per account; no multi-branch, lockers or point-of-sale.
